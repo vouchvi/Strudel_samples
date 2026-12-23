@@ -1,0 +1,5 @@
+{
+  "_base": "https://raw.githubusercontent.com/vouchvi/Strudel_samples/main/",
+  "pigeon": "pigeon.wav",
+  "pigeon_voice": ["pv/0.wav", "pv/1.wav", "pv/2.wav", "pv/3.wav", "pv/4.wav", "pv/5.wav", "pv/6.wav", "pv/7.wav"]
+}
